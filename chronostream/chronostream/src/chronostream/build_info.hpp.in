@@ -1,0 +1,6 @@
+#pragma once
+
+namespace chronostream::build {
+inline constexpr const char* kVersion = "@PROJECT_VERSION@";
+inline constexpr const char* kBuildType = "@CMAKE_BUILD_TYPE@";
+}  // namespace chronostream::build
